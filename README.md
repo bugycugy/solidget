@@ -1,3 +1,5 @@
+[English](README.md) · [Türkçe](README.tr.md)
+
 # Solidget
 
 **One solid widget for your KDE desktop.** Live system stats, your PC's specs,
@@ -24,6 +26,7 @@ and the little everyday things, all in one good-looking board.
 - **Private by default.** Your computer name, Wi-Fi name, IP, Bluetooth devices and location are
   hidden, so screenshots are safe to share.
 - **Light on your PC.** A few percent of one CPU core, and no background services.
+- **In your language.** The interface follows Plasma’s language settings; Turkish is included.
 
 ## Install
 

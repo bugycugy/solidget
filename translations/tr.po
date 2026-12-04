@@ -1,0 +1,1306 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Solidget 0.11.0\n"
+"Language: tr\n"
+"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Last-Translator: Solidget contributors\n"
+"PO-Revision-Date: 2026-12-04 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Clock & date"
+msgstr "Saat ve tarih"
+
+msgid "PC specs"
+msgstr "Bilgisayar özellikleri"
+
+msgid "CPU"
+msgstr "İşlemci"
+
+msgid "GPU"
+msgstr "Ekran kartı"
+
+msgid "Memory"
+msgstr "Bellek"
+
+msgid "Temperatures"
+msgstr "Sıcaklıklar"
+
+msgid "Network"
+msgstr "Ağ"
+
+msgid "Core heatmap"
+msgstr "Çekirdek ısı haritası"
+
+msgid "Top apps"
+msgstr "En çok kullanılan uygulamalar"
+
+msgid "Power & fans"
+msgstr "Güç ve fanlar"
+
+msgid "Storage"
+msgstr "Depolama"
+
+msgid "Battery"
+msgstr "Pil"
+
+msgid "Desk pet"
+msgstr "Masaüstü dostu"
+
+msgid "Photo of the day"
+msgstr "Günün fotoğrafı"
+
+msgid "Now playing"
+msgstr "Şimdi çalıyor"
+
+msgid "Calendar & day"
+msgstr "Takvim ve gün"
+
+msgid "Quote of the day"
+msgstr "Günün sözü"
+
+msgid "Sticky note"
+msgstr "Yapışkan not"
+
+msgid "World clocks"
+msgstr "Dünya saatleri"
+
+msgid "Focus timer"
+msgstr "Odaklanma sayacı"
+
+msgid "Uptime"
+msgstr "Çalışma süresi"
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "System health"
+msgstr "Sistem durumu"
+
+msgid "Essentials"
+msgstr "Temel bilgiler"
+
+msgid "Clock, your build and the vitals"
+msgstr "Saat, bilgisayarınız ve temel değerler"
+
+msgid "Daily"
+msgstr "Günlük"
+
+msgid "Photo, calendar, music, pet and your day"
+msgstr "Fotoğraf, takvim, müzik, dostunuz ve gününüz"
+
+msgid "Everything"
+msgstr "Hepsi"
+
+msgid "Every tile your PC supports — great full screen"
+msgstr "Bilgisayarınızın desteklediği tüm kutucuklar — tam ekran için ideal"
+
+msgid "Showcase"
+msgstr "Vitrin"
+
+msgid "Your build front and center"
+msgstr "Bilgisayarınız başrolde"
+
+msgid "Performance"
+msgstr "Performans"
+
+msgid "For gaming and heavy work"
+msgstr "Oyun ve yoğun işler için"
+
+msgid "Everyday"
+msgstr "Her gün"
+
+msgid "Calm essentials for daily use"
+msgstr "Günlük kullanım için temel bilgiler"
+
+msgid "Minimal"
+msgstr "Minimal"
+
+msgid "Just the vitals"
+msgstr "Yalnızca temel değerler"
+
+msgid "Full screen"
+msgstr "Tam ekran"
+
+msgid "Left half"
+msgstr "Sol yarı"
+
+msgid "Right half"
+msgstr "Sağ yarı"
+
+msgid "Top half"
+msgstr "Üst yarı"
+
+msgid "Bottom half"
+msgstr "Alt yarı"
+
+msgid "Top left"
+msgstr "Sol üst"
+
+msgid "Top right"
+msgstr "Sağ üst"
+
+msgid "Bottom left"
+msgstr "Sol alt"
+
+msgid "Bottom right"
+msgstr "Sağ alt"
+
+msgid "Left sidebar"
+msgstr "Sol kenar çubuğu"
+
+msgid "Right sidebar"
+msgstr "Sağ kenar çubuğu"
+
+msgid "Corner card"
+msgstr "Köşe kartı"
+
+msgid "This PC"
+msgstr "Bu bilgisayar"
+
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+msgid "Ethernet"
+msgstr "Ethernet"
+
+msgid "Focus session done"
+msgstr "Odaklanma oturumu tamamlandı"
+
+msgid "Break over"
+msgstr "Mola bitti"
+
+msgid "Time for a %1-minute break."
+msgstr "%1 dakikalık mola zamanı."
+
+msgid "Ready for another %1 minutes?"
+msgstr "%1 dakika daha odaklanmaya hazır mısınız?"
+
+msgid "Configure Solidget…"
+msgstr "Solidget’i yapılandır…"
+
+msgid "Edit Layout"
+msgstr "Düzeni düzenle"
+
+msgid "Copy PC Specs"
+msgstr "Bilgisayar özelliklerini kopyala"
+
+msgid "All tiles are hidden. Click the pencil, then Settings, to bring some back."
+msgstr "Tüm kutucuklar gizli. Bazılarını geri getirmek için kaleme, ardından Ayarlar’a tıklayın."
+
+msgid "Drag to move · drag the corner to resize"
+msgstr "Taşımak için sürükleyin · boyutlandırmak için köşeyi sürükleyin"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Reset layout"
+msgstr "Düzeni sıfırla"
+
+msgid "Back to the %1 preset: its tiles, order and automatic sizes"
+msgstr "%1 hazır düzenine dön: kutucuklar, sıralama ve otomatik boyutlar"
+
+msgid "Done"
+msgstr "Bitti"
+
+msgid "Update available"
+msgstr "Güncelleme var"
+
+msgid "Configure…"
+msgstr "Yapılandır…"
+
+msgid "%1 h"
+msgstr "%1 sa"
+
+msgid "Add cities in Settings → General"
+msgstr "Şehirleri Ayarlar → Genel bölümünden ekleyin"
+
+msgid "Same time"
+msgstr "Aynı saat"
+
+msgid "Clear"
+msgstr "Açık"
+
+msgid "Mostly clear"
+msgstr "Çoğunlukla açık"
+
+msgid "Partly cloudy"
+msgstr "Parçalı bulutlu"
+
+msgid "Overcast"
+msgstr "Kapalı"
+
+msgid "Fog"
+msgstr "Sis"
+
+msgid "Drizzle"
+msgstr "Çiseleme"
+
+msgid "Freezing rain"
+msgstr "Dondurucu yağmur"
+
+msgid "Rain"
+msgstr "Yağmur"
+
+msgid "Snow"
+msgstr "Kar"
+
+msgid "Showers"
+msgstr "Sağanak"
+
+msgid "Snow showers"
+msgstr "Karla karışık sağanak"
+
+msgid "Thunderstorm"
+msgstr "Gök gürültülü fırtına"
+
+msgid "City not found"
+msgstr "Şehir bulunamadı"
+
+msgid "Location unavailable"
+msgstr "Konum kullanılamıyor"
+
+msgid "Weather unavailable"
+msgstr "Hava durumu bilgisi yok"
+
+msgid "Note"
+msgstr "Not"
+
+msgid "Typing…"
+msgstr "Yazılıyor…"
+
+msgid "Write anything. Or start with:"
+msgstr "Bir şeyler yazın. İsterseniz şununla başlayın:"
+
+msgid "Click to write a note…"
+msgstr "Not yazmak için tıklayın…"
+
+msgid "Today I want to…"
+msgstr "Bugün yapmak istediklerim…"
+
+msgid "To buy:"
+msgstr "Alınacaklar:"
+
+msgid "Don't forget:"
+msgstr "Unutma:"
+
+msgid "%1 day"
+msgid_plural "%1 days"
+msgstr[0] "%1 gün"
+
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 saat"
+
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 dakika"
+
+msgid "days"
+msgstr "gün"
+
+msgid "Up for"
+msgstr "Çalışma süresi"
+
+msgid "since %1"
+msgstr "%1 tarihinden beri"
+
+msgid "Record %1"
+msgstr "Rekor: %1"
+
+msgid "New record!"
+msgstr "Yeni rekor!"
+
+msgid "%1 bpm"
+msgstr "%1 atım/dk"
+
+msgid "Pick a picture in Settings → Personal"
+msgstr "Ayarlar → Kişisel bölümünden bir resim seçin"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "Upload"
+msgstr "Yükle"
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "In use"
+msgstr "Kullanımda"
+
+msgid "Available"
+msgstr "Kullanılabilir"
+
+msgid "Cached"
+msgstr "Önbellekte"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "%1 connected"
+msgid_plural "%1 connected"
+msgstr[0] "%1 bağlı"
+
+msgid "Needs KDE's Bluetooth support (bluez-qt)"
+msgstr "KDE Bluetooth desteği gerekiyor (bluez-qt)"
+
+msgid "Solidget %1 is out"
+msgstr "Solidget %1 yayımlandı"
+
+msgid "You have %1. Your package manager updates it: %2"
+msgstr "Sizdeki sürüm %1. Paket yöneticiniz günceller: %2"
+
+msgid "You have %1. Update it in Discover, or get it from the Releases page. Installed with install.sh? Run git pull, then ./install.sh."
+msgstr "Sizdeki sürüm %1. Discover’dan veya Sürümler sayfasından güncelleyin. install.sh ile kurduysanız git pull, ardından ./install.sh çalıştırın."
+
+msgid "Later"
+msgstr "Daha sonra"
+
+msgid "Hide this until the next version"
+msgstr "Yeni sürüme kadar gizle"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Copy the update command"
+msgstr "Güncelleme komutunu kopyala"
+
+msgid "What's new"
+msgstr "Yenilikler"
+
+msgid "Release page"
+msgstr "Sürüm sayfası"
+
+msgid "The full notes and downloads, on GitHub"
+msgstr "Tüm sürüm notları ve indirmeler GitHub’da"
+
+msgid "Look"
+msgstr "Görünüm"
+
+msgid "Layout"
+msgstr "Düzen"
+
+msgid "Tiles"
+msgstr "Kutucuklar"
+
+msgid "Personal"
+msgstr "Kişisel"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Light"
+msgstr "Açık"
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "%1 style, %2 colors"
+msgstr "%1 stili, %2 rengi"
+
+msgid "Your system's colors and accent"
+msgstr "Sisteminizin renkleri ve vurgu rengi"
+
+msgid "Your own mix"
+msgstr "Kendi karışımınız"
+
+msgid "%1 style with %2 colors"
+msgstr "%1 stili, %2 rengiyle"
+
+msgid "Random"
+msgstr "Rastgele"
+
+msgid "Wear a random style with random colors"
+msgstr "Rastgele bir stil ve renkler kullan"
+
+msgid "Ready-made look"
+msgstr "Hazır görünüm"
+
+msgid "None, mixed by hand"
+msgstr "Yok, elle karıştırıldı"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Colors"
+msgstr "Renkler"
+
+msgid "The Plasma style uses your system's colors. Pick another style to use these."
+msgstr "Plasma stili sisteminizin renklerini kullanır. Bu renkleri kullanmak için başka bir stil seçin."
+
+msgid "Fine-tune the cards"
+msgstr "Kartları ince ayarlayın"
+
+msgid "The Plasma style draws Plasma's own cards. Pick another style to fine-tune them."
+msgstr "Plasma stili kendi kartlarını kullanır. Kartları ince ayarlamak için başka bir stil seçin."
+
+msgid "Corners"
+msgstr "Köşeler"
+
+msgid "Default"
+msgstr "Varsayılan"
+
+msgid "Square"
+msgstr "Kare"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Round"
+msgstr "Yuvarlak"
+
+msgid "Card"
+msgstr "Kart"
+
+msgid "Solid"
+msgstr "Düz"
+
+msgid "Frosted"
+msgstr "Buzlu"
+
+msgid "See-through"
+msgstr "Saydam"
+
+msgid "Shadow"
+msgstr "Gölge"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Soft"
+msgstr "Yumuşak"
+
+msgid "Numbers"
+msgstr "Sayılar"
+
+msgid "Regular"
+msgstr "Normal"
+
+msgid "Semibold"
+msgstr "Yarı kalın"
+
+msgid "Bold"
+msgstr "Kalın"
+
+msgid "Back to the style's own cards"
+msgstr "Stilin kendi kartlarına dön"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Arrange"
+msgstr "Yerleşim"
+
+msgid "Drag tiles to move them and drag a corner to resize. Reset goes back to the preset's automatic layout."
+msgstr "Kutucukları taşımak için sürükleyin, boyutlandırmak için köşelerini çekin. Sıfırla, hazır düzenin otomatik yerleşimine döner."
+
+msgid "Edit layout"
+msgstr "Düzeni düzenle"
+
+msgid "Back to the %1 preset"
+msgstr "%1 hazır düzenine dön"
+
+msgid "Place on this screen"
+msgstr "Bu ekrana yerleştir"
+
+msgid "Placement works when Solidget is on the desktop."
+msgstr "Yerleştirme, Solidget masaüstündeyken kullanılabilir."
+
+msgid "Grid"
+msgstr "Izgara"
+
+msgid "Screen orientation"
+msgstr "Ekran yönü"
+
+msgid "Auto"
+msgstr "Otomatik"
+
+msgid "Landscape"
+msgstr "Yatay"
+
+msgid "Portrait"
+msgstr "Dikey"
+
+msgid "Tile size"
+msgstr "Kutucuk boyutu"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "Extra large"
+msgstr "Çok büyük"
+
+msgid "Presets"
+msgstr "Hazır düzenler"
+
+msgid "Which tiles to show, in a ready-made arrangement."
+msgstr "Gösterilecek kutucuklar ve hazır yerleşimleri."
+
+msgid "Show or hide tiles and pick their size in grid cells (columns × rows)."
+msgstr "Kutucukları gösterin veya gizleyin; ızgara hücrelerindeki boyutlarını seçin (sütun × satır)."
+
+msgid "Not detected on this PC"
+msgstr "Bu bilgisayarda algılanmadı"
+
+msgid "Click to change size"
+msgstr "Boyutu değiştirmek için tıklayın"
+
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+msgid "How long your PC has been on, over a scene. Tip: click the tile to try the next scene."
+msgstr "Bilgisayarınızın ne kadar süredir açık olduğunu bir sahne üzerinde gösterir. İpucu: Sonraki sahneyi görmek için kutucuğa tıklayın."
+
+msgid "Scene"
+msgstr "Sahne"
+
+msgid "Sky"
+msgstr "Gökyüzü"
+
+msgid "Ticks"
+msgstr "Çizgiler"
+
+msgid "Binary"
+msgstr "İkili"
+
+msgid "Terminal"
+msgstr "Terminal"
+
+msgid "Pulse"
+msgstr "Nabız"
+
+msgid "Mood"
+msgstr "Ruh hâli"
+
+msgid "Orbit"
+msgstr "Yörünge"
+
+msgid "Aurora"
+msgstr "Kutup ışıkları"
+
+msgid "Picture"
+msgstr "Resim"
+
+msgid "Plain"
+msgstr "Sade"
+
+msgid "Change picture…"
+msgstr "Resmi değiştir…"
+
+msgid "Choose a picture…"
+msgstr "Bir resim seç…"
+
+msgid "Remove the picture"
+msgstr "Resmi kaldır"
+
+msgid "Fill"
+msgstr "Doldur"
+
+msgid "Fit"
+msgstr "Sığdır"
+
+msgid "Darken"
+msgstr "Koyulaştır"
+
+msgid "Choose a picture"
+msgstr "Bir resim seç"
+
+msgid "Pictures (*.png *.jpg *.jpeg *.webp *.gif *.bmp)"
+msgstr "Resimler (*.png *.jpg *.jpeg *.webp *.gif *.bmp)"
+
+msgid "Show as"
+msgstr "Şöyle göster"
+
+msgid "Words"
+msgstr "Yazıyla"
+
+msgid "Days"
+msgstr "Gün"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "Font"
+msgstr "Yazı tipi"
+
+msgid "Same as the look"
+msgstr "Görünümle aynı"
+
+msgid "Pixel"
+msgstr "Piksel"
+
+msgid "Weight"
+msgstr "Kalınlık"
+
+msgid "Thin"
+msgstr "İnce"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Color"
+msgstr "Renk"
+
+msgid "Accent"
+msgstr "Vurgu"
+
+msgid "Position"
+msgstr "Konum"
+
+msgid "Top"
+msgstr "Üst"
+
+msgid "Middle"
+msgstr "Orta"
+
+msgid "Bottom"
+msgstr "Alt"
+
+msgid "Show when it started"
+msgstr "Başlangıç zamanını göster"
+
+msgid "Show your record"
+msgstr "Rekorunuzu göster"
+
+msgid "The longest your PC has stayed on."
+msgstr "Bilgisayarınızın en uzun açık kalma süresi."
+
+msgid "Your connected headphones, mice and keyboards with their batteries."
+msgstr "Bağlı kulaklıklar, fareler ve klavyeler ile pil durumları."
+
+msgid "Names"
+msgstr "Adlar"
+
+msgid "Hide personal info is on, so only the kind of device shows."
+msgstr "Kişisel bilgileri gizleme açık; yalnızca cihaz türü gösterilir."
+
+msgid "Device's own"
+msgstr "Cihazın kendi"
+
+msgid "Kind"
+msgstr "Tür"
+
+msgid "One"
+msgstr "Tek renk"
+
+msgid "Rainbow"
+msgstr "Gökkuşağı"
+
+msgid "By charge"
+msgstr "Şarj durumuna göre"
+
+msgid "Warn when low"
+msgstr "Azaldığında uyar"
+
+msgid "The device turns red and the tile glows."
+msgstr "Cihaz kırmızıya döner, kutucuk parlar."
+
+msgid "Never"
+msgstr "Asla"
+
+msgid "Use the buttons on the tile to pet, feed, wash, clean up after, walk and play with it. Click the pet to pet it."
+msgstr "Kutucuktaki düğmelerle dostunuzu sevin, besleyin, yıkayın, temizleyin, gezdirin ve oynatın. Sevmek için üzerine tıklayın."
+
+msgid "Pet"
+msgstr "Sev"
+
+msgid "Poodle"
+msgstr "Kaniş"
+
+msgid "Cat"
+msgstr "Kedi"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "No name"
+msgstr "İsimsiz"
+
+msgid "Walks go to"
+msgstr "Gezinti yeri"
+
+msgid "Mix picks somewhere new each time. Weather goes out in the snow when it's snowing where you are."
+msgstr "Karışık her seferinde yeni bir yer seçer. Hava durumu seçeneği, bulunduğunuz yerde kar yağarken karda gezdirir."
+
+msgid "Mix"
+msgstr "Karışık"
+
+msgid "Weather"
+msgstr "Hava durumu"
+
+msgid "The park"
+msgstr "Park"
+
+msgid "The snow"
+msgstr "Kar"
+
+msgid "The beach"
+msgstr "Sahil"
+
+msgid "Care buttons"
+msgstr "Bakım düğmeleri"
+
+msgid "Always"
+msgstr "Her zaman"
+
+msgid "On hover"
+msgstr "Üzerine gelince"
+
+msgid "Needs looking after"
+msgstr "Bakım gerekiyor"
+
+msgid "Food, fun, baths and walks run down over time, only while it's on screen. Off: always happy."
+msgstr "Ekrandayken zamanla acıkır, sıkılır ve banyo ya da gezinti ister. Kapalıyken hep mutlu kalır."
+
+msgid "Furnished room"
+msgstr "Döşenmiş oda"
+
+msgid "Off shows just the pet, like before."
+msgstr "Kapalıyken eskisi gibi yalnızca dostunuz görünür."
+
+msgid "Room"
+msgstr "Oda"
+
+msgid "Nerd: a dark den with a desk setup, game covers and a server rack."
+msgstr "Meraklı: masa düzeni, oyun kapakları ve sunucu rafı bulunan karanlık bir oda."
+
+msgid "Cozy"
+msgstr "Rahat"
+
+msgid "Nerd"
+msgstr "Meraklı"
+
+msgid "Show weather on the clock"
+msgstr "Saatte hava durumunu göster"
+
+msgid "Automatic (%1)"
+msgstr "Otomatik (%1)"
+
+msgid "City — leave empty for automatic"
+msgstr "Şehir — otomatik için boş bırakın"
+
+msgid "Location is guessed from your internet connection; type a city if it's off."
+msgstr "Konumunuz internet bağlantınızdan tahmin edilir; yanlışsa bir şehir yazın."
+
+msgid "Up to 6 cities, separated by commas. Each name is looked up once to find its time zone."
+msgstr "Virgülle ayrılmış en fazla 6 şehir. Saat dilimini bulmak için her şehir adına bir kez bakılır."
+
+msgid "London, New York, Tokyo"
+msgstr "Londra, New York, Tokyo"
+
+msgid "Focus / break"
+msgstr "Odaklanma / mola"
+
+msgid "Units"
+msgstr "Birimler"
+
+msgid "Clocks"
+msgstr "Saatler"
+
+msgid "12-hour"
+msgstr "12 saat"
+
+msgid "24-hour"
+msgstr "24 saat"
+
+msgid "PC temperatures"
+msgstr "Bilgisayar sıcaklıkları"
+
+msgid "Sizes"
+msgstr "Boyutlar"
+
+msgid "Network speed"
+msgstr "Ağ hızı"
+
+msgid "System check"
+msgstr "Sistem denetimi"
+
+msgid "%1 · Plasma %2"
+msgstr "%1 · Plasma %2"
+
+msgid "Everything's in place"
+msgstr "Her şey hazır"
+
+msgid "All tiles have what they need."
+msgstr "Tüm kutucuklar için gerekenler mevcut."
+
+msgid "Can't read your hardware"
+msgstr "Donanım bilgileri okunamıyor"
+
+msgid "PC specs, fans and battery need python3. Install it, then restart Plasma."
+msgstr "Bilgisayar özellikleri, fanlar ve pil için python3 gerekir. Yükleyip Plasma’yı yeniden başlatın."
+
+msgid "No live stats"
+msgstr "Canlı istatistik yok"
+
+msgid "CPU, memory and network numbers come from KDE's system monitor service. Install the \"ksystemstats\" package, then restart Plasma."
+msgstr "İşlemci, bellek ve ağ bilgileri KDE sistem izleme hizmetinden gelir. “ksystemstats” paketini yükleyip Plasma’yı yeniden başlatın."
+
+msgid "Needs %1. To add it: %2"
+msgstr "%1 gerekiyor. Yüklemek için: %2"
+
+msgid "Needs %1 from your distribution."
+msgstr "Dağıtımınızın %1 paketini gerektirir."
+
+msgid "Copy the install command"
+msgstr "Kurulum komutunu kopyala"
+
+msgid "Updates"
+msgstr "Güncellemeler"
+
+msgid "Solidget %1"
+msgstr "Solidget %1"
+
+msgid "Version %1 is out: see the top of Settings."
+msgstr "%1 sürümü yayımlandı: Ayarlar’ın üst kısmına bakın."
+
+msgid "Version %1 is out."
+msgstr "%1 sürümü yayımlandı."
+
+msgid "You have the latest version."
+msgstr "En yeni sürüm sizde."
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "Show the update notice again"
+msgstr "Güncelleme bildirimini yeniden göster"
+
+msgid "Check for new versions"
+msgstr "Yeni sürümleri denetle"
+
+msgid "Once a day, asks GitHub for the latest version number. Nothing is installed by itself."
+msgstr "Günde bir kez en son sürüm numarasını GitHub’a sorar. Hiçbir şey kendiliğinden yüklenmez."
+
+msgid "Settings button"
+msgstr "Ayarlar düğmesi"
+
+msgid "Show when hovering"
+msgstr "Üzerine gelince göster"
+
+msgid "Off: right-click the widget and pick Configure Solidget to open Settings."
+msgstr "Kapalıyken Ayarlar’ı açmak için widget’a sağ tıklayıp Solidget’i Yapılandır’ı seçin."
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "Hide personal info"
+msgstr "Kişisel bilgileri gizle"
+
+msgid "Computer name, network name, IP address, Bluetooth device names and weather location. Keep on to share screenshots safely."
+msgstr "Bilgisayar adı, ağ adı, IP adresi, Bluetooth cihaz adları ve hava durumu konumu. Ekran görüntülerini güvenle paylaşmak için açık tutun."
+
+msgid "Nothing playing"
+msgstr "Hiçbir şey çalmıyor"
+
+msgid "Last: %1, %2"
+msgstr "Son: %1, %2"
+
+msgid "Last: %1"
+msgstr "Son: %1"
+
+msgid "Open %1"
+msgstr "%1 öğesini aç"
+
+msgid "Muted"
+msgstr "Sessiz"
+
+msgid "Previous"
+msgstr "Önceki"
+
+msgid "Pause"
+msgstr "Duraklat"
+
+msgid "Play"
+msgstr "Oynat"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "Working hard!"
+msgstr "Çok çalışıyor!"
+
+msgid "Fresh start!"
+msgstr "Yeni başlangıç!"
+
+msgid "Feeling good"
+msgstr "İyi hissediyor"
+
+msgid "Steady going"
+msgstr "İyi gidiyor"
+
+msgid "Getting sleepy…"
+msgstr "Uykusu geliyor…"
+
+msgid "Reboot me, please?"
+msgstr "Yeniden başlatır mısın?"
+
+msgid "Read"
+msgstr "Oku"
+
+msgid "Write"
+msgstr "Yaz"
+
+msgid "Free"
+msgstr "Boş"
+
+msgid "Health"
+msgstr "Sağlık"
+
+msgid "Great"
+msgstr "Harika"
+
+msgid "Good"
+msgstr "İyi"
+
+msgid "Needs care"
+msgstr "İlgilenilmeli"
+
+msgid "Trouble"
+msgstr "Sorun var"
+
+msgid "Failing"
+msgstr "Arızalanıyor"
+
+msgid "%1% worn"
+msgstr "%1% yıpranmış"
+
+msgid "Drive"
+msgid_plural "Drives"
+msgstr[0] "Sürücü"
+
+msgid "Healthy"
+msgstr "Sağlıklı"
+
+msgid "Space on %1"
+msgstr "%1 alanında"
+
+msgid "%1% free"
+msgstr "%1% boş"
+
+msgid "Free space"
+msgstr "Boş alan"
+
+msgid "Plenty"
+msgstr "Yeterli"
+
+msgid "SSD"
+msgstr "SSD"
+
+msgid "Cool"
+msgstr "Serin"
+
+msgid "%1% used"
+msgstr "%1% kullanılıyor"
+
+msgid "Swap"
+msgstr "Takas alanı"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Failed service"
+msgid_plural "Failed services"
+msgstr[0] "Başarısız hizmet"
+
+msgid "Services"
+msgstr "Hizmetler"
+
+msgid "All running"
+msgstr "Tümü çalışıyor"
+
+msgid "Security updates"
+msgstr "Güvenlik güncellemeleri"
+
+msgid "Up to date"
+msgstr "Güncel"
+
+msgid "Restart"
+msgstr "Yeniden başlat"
+
+msgid "Needed"
+msgstr "Gerekli"
+
+msgid "auto"
+msgstr "otomatik"
+
+msgid "Default size"
+msgstr "Varsayılan boyut"
+
+msgid "Hide this tile"
+msgstr "Bu kutucuğu gizle"
+
+msgid "Headset"
+msgstr "Kulaklıklı mikrofon"
+
+msgid "Headphones"
+msgstr "Kulaklık"
+
+msgid "Speaker"
+msgstr "Hoparlör"
+
+msgid "Mouse"
+msgstr "Fare"
+
+msgid "Keyboard"
+msgstr "Klavye"
+
+msgid "Controller"
+msgstr "Oyun kumandası"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Computer"
+msgstr "Bilgisayar"
+
+msgid "Camera"
+msgstr "Kamera"
+
+msgid "Device"
+msgstr "Cihaz"
+
+msgctxt "%1%"
+msgid "battery level"
+msgstr "pil seviyesi"
+
+msgid "+%1 more"
+msgid_plural "+%1 more"
+msgstr[0] "+%1 tane daha"
+
+msgid "Bluetooth is off"
+msgstr "Bluetooth kapalı"
+
+msgid "Nothing connected"
+msgstr "Bağlı cihaz yok"
+
+msgid "%1 paired device"
+msgid_plural "%1 paired devices"
+msgstr[0] "%1 eşleştirilmiş cihaz"
+
+msgid "Running hot"
+msgstr "Çok sıcak"
+
+msgid "Warm"
+msgstr "Ilık"
+
+msgid "VRAM"
+msgstr "Video belleği"
+
+msgid "Shared"
+msgstr "Paylaşımlı"
+
+msgid "Temperature"
+msgstr "Sıcaklık"
+
+msgid "Power"
+msgstr "Güç"
+
+msgid "by memory ⇅"
+msgstr "belleğe göre ⇅"
+
+msgid "by CPU ⇅"
+msgstr "işlemciye göre ⇅"
+
+msgid "Background Services"
+msgstr "Arka plan hizmetleri"
+
+msgid "%1 cores"
+msgstr "%1 çekirdek"
+
+msgid "%1 threads"
+msgstr "%1 iş parçacığı"
+
+msgid "%1 GHz boost"
+msgstr "%1 GHz artırma"
+
+msgid "Processor"
+msgstr "İşlemci"
+
+msgid "Graphics"
+msgstr "Grafik birimi"
+
+msgid "%1 VRAM"
+msgstr "%1 video belleği"
+
+msgid "Motherboard"
+msgstr "Anakart"
+
+msgid "Display %1"
+msgstr "Ekran %1"
+
+msgid "Display"
+msgstr "Ekran"
+
+msgid "System"
+msgstr "Sistem"
+
+msgid "Reading your hardware…"
+msgstr "Donanımınız okunuyor…"
+
+msgid "Up %1"
+msgstr "Çalışma süresi %1"
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Copy specs"
+msgstr "Özellikleri kopyala"
+
+msgid "Clock"
+msgstr "Saat"
+
+msgid "Threads"
+msgstr "İş parçacıkları"
+
+msgid "Plugged in · charging"
+msgstr "Fişe takılı · şarj oluyor"
+
+msgid "Plugged in"
+msgstr "Fişe takılı"
+
+msgid "On battery"
+msgstr "Pil kullanılıyor"
+
+msgid "GPU board power"
+msgstr "Ekran kartı gücü"
+
+msgid "Battery draw"
+msgstr "Pil tüketimi"
+
+msgid "Peak today %1 W"
+msgstr "Bugünkü tepe değer %1 W"
+
+msgid "full in %1"
+msgstr "%1 içinde dolacak"
+
+msgid "%1 left"
+msgstr "%1 kaldı"
+
+msgid "No fan sensors found"
+msgstr "Fan sensörü bulunamadı"
+
+msgid "Idle"
+msgstr "Boşta"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Charger"
+msgstr "Şarj cihazı"
+
+msgid "Unplugged"
+msgstr "Fişten çekili"
+
+msgid "Full in"
+msgstr "Dolmasına kalan"
+
+msgid "Time left"
+msgstr "Kalan süre"
+
+msgid "Break"
+msgstr "Mola"
+
+msgid "Focus"
+msgstr "Odaklanma"
+
+msgid "%1 session"
+msgid_plural "%1 sessions"
+msgstr[0] "%1 oturum"
+
+msgid "Start"
+msgstr "Başlat"
+
+msgid "Skip break"
+msgstr "Molayı atla"
+
+msgid "Finish now"
+msgstr "Şimdi bitir"
+
+msgid "Loading photo…"
+msgstr "Fotoğraf yükleniyor…"
+
+msgid "Photo of the day needs an internet connection"
+msgstr "Günün fotoğrafı için internet bağlantısı gerekir"
+
+msgid "Cores"
+msgstr "Çekirdekler"
+
+msgid "New moon"
+msgstr "Yeni ay"
+
+msgid "Waxing crescent"
+msgstr "Hilal (büyüyen)"
+
+msgid "First quarter"
+msgstr "İlk dördün"
+
+msgid "Waxing gibbous"
+msgstr "Şişkin ay (büyüyen)"
+
+msgid "Full moon"
+msgstr "Dolunay"
+
+msgid "Waning gibbous"
+msgstr "Şişkin ay (küçülen)"
+
+msgid "Last quarter"
+msgstr "Son dördün"
+
+msgid "Waning crescent"
+msgstr "Hilal (küçülen)"
+
+msgid "Bluetooth audio"
+msgstr "Bluetooth sesi"
+
+msgid "woof!"
+msgstr "Hav!"
+
+msgid "Feed"
+msgstr "Besle"
+
+msgid "Bath"
+msgstr "Yıka"
+
+msgid "Clean up"
+msgstr "Temizle"
+
+msgid "Go home"
+msgstr "Eve dön"
+
+msgid "Walk"
+msgstr "Gezdir"
+
+msgid "Good night"
+msgstr "İyi geceler"
+
+msgid "Good morning"
+msgstr "Günaydın"
+
+msgid "Good afternoon"
+msgstr "Tünaydın"
+
+msgid "Good evening"
+msgstr "İyi akşamlar"
+
+msgid "Feels %1 · %2%"
+msgstr "Hissedilen %1 · %2%"
+
+msgid "Feels %1"
+msgstr "Hissedilen %1"
+

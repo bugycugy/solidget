@@ -3,6 +3,8 @@
         "Id": "io.github.solidget",
         "Name": "Solidget",
         "Description": "Live stats, your PC's specs and your day, in one board that matches your Plasma desktop.",
+        "Name[tr]": "Solidget",
+        "Description[tr]": "KDE masaüstünüz için canlı sistem bilgilerini, bilgisayar özelliklerini ve günlük araçları tek bir panoda sunan widget.",
         "Icon": "computer",
         "Category": "System Information",
         "License": "GPL-2.0-or-later",
