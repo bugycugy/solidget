@@ -17,6 +17,7 @@
 - **Düzeni siz belirleyin.** Kutucukları sürükleyin, boyutlandırın ve ihtiyacınız olmayanları gizleyin.
 - **Gizlilik varsayılan olarak korunur.** Bilgisayarınızın adı, Wi-Fi adı, IP adresi, Bluetooth cihazları ve konum gizlenir; ekran görüntülerini güvenle paylaşabilirsiniz.
 - **Bilgisayarınızı yormaz.** Bir CPU çekirdeğinin birkaç yüzdesini kullanır ve arka plan hizmeti çalıştırmaz.
+- **Türkçe arayüz.** Arayüz, Plasma’nın dil ayarını izler; Türkçe çeviri dahildir.
 
 ## Kurulum
 

@@ -53,6 +53,7 @@ See errors: `journalctl --user -u plasma-plasmashell -f | grep -i solidget`
 - Match the code around you. 4 spaces, no tabs.
 - Comments explain *why*, not *what*.
 - Wrap every visible string in `i18n()`.
+- When changing interface text, update `translations/tr.po` and run `./translations/build.sh`.
 - Use `console.warn` for debugging; Plasma drops `console.log`.
 - In QML, never write `foo: foo` when an object has the id `foo`. It silently
   binds to itself.
