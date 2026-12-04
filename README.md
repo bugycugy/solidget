@@ -1,3 +1,5 @@
+[English](README.md) · [Türkçe](README.tr.md)
+
 # Solidget
 
 **One solid widget for your KDE desktop.** Live system stats, your PC's specs,
